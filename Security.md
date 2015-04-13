@@ -1,5 +1,3 @@
-## Sistem Keamanan
-
 ### Metode Pengamanan
 
 Metode yang digunakan adalah *Diffie-Hellman*, *Blum Blum Shub*,  *Viginere*, dan *Playfair*.
